@@ -9,3 +9,9 @@ Meu nome é Raysson Boas
 ![](https://media1.tenor.com/m/EWYXEGs3XskAAAAd/i-phone.gif)
 
 ![](https://media1.tenor.com/m/Yx0uMcIl7VsAAAAC/apple-iphone13.gif)
+
+![](https://media1.tenor.com/m/sWEUdV5LQdkAAAAC/yes-apple.gif)
+
+![](https://media1.tenor.com/m/u4YFDom2imAAAAAd/apple-apple-iphone.gif)
+
+![](https://media1.tenor.com/m/wVWx8DALpwoAAAAd/apple-apple-event.gif)
