@@ -15,3 +15,5 @@ Meu nome é Raysson Boas
 ![](https://media1.tenor.com/m/u4YFDom2imAAAAAd/apple-apple-iphone.gif)
 
 ![](https://media1.tenor.com/m/wVWx8DALpwoAAAAd/apple-apple-event.gif)
+
+![](https://tenor.com/loJOPv2zjzV.gif)
