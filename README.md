@@ -1,6 +1,6 @@
 ### Ola seja bem vindo ao meu perfil 🖥️
 
-Meu nome é Raysson Boas
+Meu nome é Raysson
 
 - Estudo na plataforma [alura](https://www.alura.com.br)
 - To  Desenvolvendo na linguagem javaScript
