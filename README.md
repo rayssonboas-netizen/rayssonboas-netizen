@@ -3,7 +3,7 @@
 Meu nome é Raysson Boas
 
 - Estudo na plataforma [alura](https://www.alura.com.br)
-- To  Dsenvolvendo na linguagem javaScript
+- To  Desenvolvendo na linguagem javaScript
 - Ultilizo esse espaço para minha organizaçao e compartilhamento dos meus *Progetos* _desnvolvindos_
 
 ![](https://media1.tenor.com/m/EWYXEGs3XskAAAAd/i-phone.gif)
